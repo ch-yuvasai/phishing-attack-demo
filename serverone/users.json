@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1782716044314",
+    "email": "test@example.com",
+    "passwordHash": "$2b$10$0eS6DQE4.oumRLAaBJizJOPnGbS5UzYJV3Q9VlfANKGD72Jj3ba0.",
+    "createdAt": "2026-06-29T06:54:04.314Z"
+  },
+  {
+    "id": "1782717373376",
+    "email": "test123@example.com",
+    "passwordHash": "$2b$10$zWpnJx7XyGq.i0gjqlDVrOTwEsRmlYB8JjP.wCQW61B.NnNdnNK6m",
+    "createdAt": "2026-06-29T07:16:13.376Z"
+  }
+]
